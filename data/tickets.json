@@ -1,0 +1,251 @@
+[
+  {
+    "id": "DS-2417",
+    "consumer": "Ayesha Siddiqui",
+    "consumerNo": "04-2219-883410",
+    "disco": "LESCO",
+    "city": "Lahore",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "4 kW",
+    "meterType": "Single phase, static",
+    "category": "metering",
+    "subject": "Defective meter not replaced for three weeks",
+    "body": "My meter stopped recording on 24 November. The sub-divisional office says replacement depends on stock, but I have now received an average bill for two months. I want the meter replaced and the average billing corrected.",
+    "receivedAt": "2026-12-16T08:40:00+05:00",
+    "status": "drafted",
+    "priority": "high",
+    "channel": "email",
+    "assignedTo": "Desk 2 / Metering",
+    "history": [
+      {
+        "at": "2026-12-16T08:40:00+05:00",
+        "actor": "Consumer",
+        "note": "Complaint received by email with meter photograph attached."
+      },
+      {
+        "at": "2026-12-17T13:00:36.366Z",
+        "actor": "Desk agent",
+        "note": "Status set to drafted from the workspace.",
+        "status": "drafted"
+      }
+    ]
+  },
+  {
+    "id": "DS-2418",
+    "consumer": "Bilal Ahmed",
+    "consumerNo": "04-1108-772091",
+    "disco": "IESCO",
+    "city": "Islamabad",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "6 kW",
+    "meterType": "Single phase, AMI",
+    "category": "billing",
+    "subject": "Bill delivered after the due date with late payment surcharge",
+    "body": "The December bill was delivered on 12 December with a due date of 15 December. I did not get seven clear days, and the bill already includes late payment surcharge. Please correct the due date and remove the LPS.",
+    "receivedAt": "2026-12-16T09:05:00+05:00",
+    "status": "open",
+    "priority": "normal",
+    "channel": "helpline",
+    "assignedTo": "Desk 1 / Billing",
+    "history": [
+      {
+        "at": "2026-12-16T09:05:00+05:00",
+        "actor": "Helpline",
+        "note": "Caller says bill was delivered three days before the due date."
+      }
+    ]
+  },
+  {
+    "id": "DS-2419",
+    "consumer": "Hina Traders",
+    "consumerNo": "04-3390-114785",
+    "disco": "GEPCO",
+    "city": "Gujranwala",
+    "tariff": "B-2 Commercial",
+    "sanctionedLoad": "25 kW",
+    "meterType": "Three phase, CT operated",
+    "category": "detection",
+    "subject": "Detection bill raised for eight months without a hearing",
+    "body": "A detection bill was raised for eight months of alleged tampering. We were not given a notice or a review-committee hearing. The consumption used is much higher than our last twelve months. We dispute the period, the units and the procedure.",
+    "receivedAt": "2026-12-16T09:22:00+05:00",
+    "status": "escalated",
+    "priority": "urgent",
+    "channel": "walk-in",
+    "assignedTo": "Desk 2 / Detection",
+    "history": [
+      {
+        "at": "2026-12-16T09:22:00+05:00",
+        "actor": "Consumer",
+        "note": "Walk-in with detection bill and last year's paid bills."
+      },
+      {
+        "at": "2026-12-16T10:10:00+05:00",
+        "actor": "Supervisor",
+        "note": "Escalated to detection review committee; evidence bundle requested.",
+        "status": "escalated"
+      }
+    ]
+  },
+  {
+    "id": "DS-2420",
+    "consumer": "Muhammad Faheem",
+    "consumerNo": "04-7712-009331",
+    "disco": "MEPCO",
+    "city": "Multan",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "8 kW",
+    "meterType": "Three phase, static",
+    "category": "disconnection",
+    "subject": "Installment plan defaulted and supply disconnected",
+    "body": "I was allowed to pay my arrears in four installments. I missed the third installment by two days and the connection was disconnected without another notice. I am ready to pay. How much must I deposit for reconnection?",
+    "receivedAt": "2026-12-16T09:48:00+05:00",
+    "status": "drafted",
+    "priority": "high",
+    "channel": "web",
+    "assignedTo": "Desk 1 / Collections",
+    "history": [
+      {
+        "at": "2026-12-16T09:48:00+05:00",
+        "actor": "Consumer",
+        "note": "Web form submission with installment agreement number."
+      },
+      {
+        "at": "2026-12-16T10:02:00+05:00",
+        "actor": "Desk 1",
+        "note": "Draft reply prepared using the installment/reconnection rule.",
+        "status": "drafted"
+      }
+    ]
+  },
+  {
+    "id": "DS-2421",
+    "consumer": "Sana Riaz",
+    "consumerNo": "04-4420-665812",
+    "disco": "FESCO",
+    "city": "Faisalabad",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "4 kW",
+    "meterType": "Single phase, static",
+    "category": "connection",
+    "subject": "First bill issued four months after connection",
+    "body": "My connection was energized in August, but I received the first bill in December. The bill covers four months in one slab and is much higher than expected. I want the bill checked and the slab corrected.",
+    "receivedAt": "2026-12-16T10:05:00+05:00",
+    "status": "open",
+    "priority": "normal",
+    "channel": "email",
+    "assignedTo": "Desk 1 / Billing",
+    "history": [
+      {
+        "at": "2026-12-16T10:05:00+05:00",
+        "actor": "Consumer",
+        "note": "Email includes connection date and the first bill."
+      }
+    ]
+  },
+  {
+    "id": "DS-2422",
+    "consumer": "Rehman Textiles",
+    "consumerNo": "04-9902-337120",
+    "disco": "K-Electric",
+    "city": "Karachi",
+    "tariff": "B-3 Industrial",
+    "sanctionedLoad": "500 kW",
+    "meterType": "Three phase, CT operated",
+    "category": "connection",
+    "subject": "Bank guarantee renewal against security deposit",
+    "body": "Our bank guarantee given in lieu of the security deposit is due for renewal. Please confirm the renewal interval and what happens if the guarantee lapses while the connection is active.",
+    "receivedAt": "2026-12-16T10:31:00+05:00",
+    "status": "open",
+    "priority": "low",
+    "channel": "email",
+    "assignedTo": "Desk 3 / Connections",
+    "history": [
+      {
+        "at": "2026-12-16T10:31:00+05:00",
+        "actor": "Consumer",
+        "note": "Finance department requesting the applicable rule."
+      }
+    ]
+  },
+  {
+    "id": "DS-2423",
+    "consumer": "Nadia Kamran",
+    "consumerNo": "04-2187-550034",
+    "disco": "LESCO",
+    "city": "Lahore",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "2 kW",
+    "meterType": "Single phase, static",
+    "category": "billing",
+    "subject": "Average bill for an unoccupied house",
+    "body": "The house was unoccupied for two months while I was abroad. The meter was defective and DISCO issued average bills. I have a passport stamp and a vacant-possession certificate. Am I liable for the full average bill?",
+    "receivedAt": "2026-12-16T10:52:00+05:00",
+    "status": "open",
+    "priority": "normal",
+    "channel": "web",
+    "assignedTo": "Desk 1 / Billing",
+    "history": [
+      {
+        "at": "2026-12-16T10:52:00+05:00",
+        "actor": "Consumer",
+        "note": "Uploaded passport stamp and possession certificate."
+      }
+    ]
+  },
+  {
+    "id": "DS-2424",
+    "consumer": "Zafar Iqbal",
+    "consumerNo": "04-6600-118902",
+    "disco": "PESCO",
+    "city": "Peshawar",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "6 kW",
+    "meterType": "Single phase, static",
+    "category": "detection",
+    "subject": "Request for evidence used in a theft bill",
+    "body": "A theft bill was raised after an inspection. I have asked for the inspection report, photographs and the meter test result, but the office has only given me a one-line calculation. What evidence is DISCO required to record?",
+    "receivedAt": "2026-12-16T11:14:00+05:00",
+    "status": "open",
+    "priority": "high",
+    "channel": "email",
+    "assignedTo": "Desk 2 / Detection",
+    "history": [
+      {
+        "at": "2026-12-16T11:14:00+05:00",
+        "actor": "Consumer",
+        "note": "Email requests the inspection record under the CSM."
+      }
+    ]
+  },
+  {
+    "id": "DS-2409",
+    "consumer": "Imran Shah",
+    "consumerNo": "04-5120-778041",
+    "disco": "HESCO",
+    "city": "Abbottabad",
+    "tariff": "A-1 Residential",
+    "sanctionedLoad": "4 kW",
+    "meterType": "Single phase, static",
+    "category": "complaints",
+    "subject": "Complaint closed without a written decision",
+    "body": "My billing complaint was marked closed, but I never received a written decision or the refund. I want to know where to escalate and what timeline applies.",
+    "receivedAt": "2026-12-15T15:20:00+05:00",
+    "status": "resolved",
+    "priority": "normal",
+    "channel": "email",
+    "assignedTo": "Desk 1 / Billing",
+    "history": [
+      {
+        "at": "2026-12-15T15:20:00+05:00",
+        "actor": "Consumer",
+        "note": "Follow-up on closed complaint."
+      },
+      {
+        "at": "2026-12-15T16:05:00+05:00",
+        "actor": "Desk 1",
+        "note": "Explained POI/NEPRA escalation and asked for the complaint number.",
+        "status": "resolved"
+      }
+    ]
+  }
+]
