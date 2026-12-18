@@ -1,0 +1,35 @@
+{
+  "name": "disco-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A citation-grounded support copilot for electricity distribution company (DISCO) billing and metering complaints, built on NEPRA rules.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "ingest": "tsx scripts/ingest.ts",
+    "eval": "tsx scripts/eval.ts",
+    "ask": "tsx scripts/ask.ts"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "stemmer": "^2.0.1",
+    "unpdf": "^1.4.0",
+    "zod": "^4.6.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.13",
+    "typescript": "^5"
+  }
+}
