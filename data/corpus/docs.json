@@ -1,0 +1,32 @@
+[
+  {
+    "id": "csm-2025",
+    "title": "NEPRA Consumer Service Manual (Revised 2025)",
+    "shortTitle": "CSM 2025",
+    "issuer": "National Electric Power Regulatory Authority (NEPRA)",
+    "effective": "2025-11-26",
+    "url": "https://nepra.org.pk/Legislation/7-Manuals/2025/CONSUMER%20SERVICE%20MANUAL%20(CSM)%20REVISED%202025.pdf",
+    "note": "The primary consumer-service code for Pakistan's distribution companies (DISCOs). Chapters 4, 6, 8, 9 and 10 govern metering, billing, disconnection and complaint handling.",
+    "weight": 1
+  },
+  {
+    "id": "psdr-2005",
+    "title": "NEPRA Performance Standards (Distribution) Rules, 2005",
+    "shortTitle": "PSDR 2005",
+    "issuer": "National Electric Power Regulatory Authority (NEPRA)",
+    "effective": "2005-01-11",
+    "url": "https://nepra.org.pk/Legislation/2-Rules/2.6%20NEPRA%20Performance%20Standards%20(Distribution)%20Rules,%202005/NEPRA%20Performance%20Standards%20(Distribution)%20Rules%202005%20along%20with%20amendments.pdf",
+    "note": "Rules 5 and 6 require complaint registration and finalisation of metering/billing disputes within 21 days, with meter inspection within 5 days.",
+    "weight": 0.9
+  },
+  {
+    "id": "psdr-2026",
+    "title": "NEPRA Performance Standards (Distribution) Regulations, 2026",
+    "shortTitle": "PSDR 2026",
+    "issuer": "National Electric Power Regulatory Authority (NEPRA)",
+    "effective": "2026-08-25",
+    "url": "https://nepra.org.pk/Legislation/3-Reg/3.39%20NEPRA%20Performance%20Standards%20(Distribution)%20Regulations,%202026/SRO%201430(I)-2026%20Dated%2025-08-2026.pdf",
+    "note": "Newer performance standards and compensation schedule. Defective-meter replacement timelines refer to the applicable distribution service manual (the CSM).",
+    "weight": 0.85
+  }
+]
