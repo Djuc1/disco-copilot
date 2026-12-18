@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "q001",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "How quickly must DISCO replace a defective meter?",
+    "expectedClauses": ["csm-2025:4.3.1(a)"],
+    "expectedFacts": [["two billing cycles", "2 billing cycles", "immediately"]],
+    "expectedStatus": "answered",
+    "notes": "Replacement is immediate, or within two billing cycles if stock is unavailable."
+  },
+  {
+    "id": "q002",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "For how long may DISCO bill a burnt meter on an average basis?",
+    "expectedClauses": ["csm-2025:4.3.1(b)"],
+    "expectedFacts": [["two months", "2 months"]],
+    "expectedStatus": "answered",
+    "notes": "Average billing for a defective/burnt meter is capped at two months."
+  },
+  {
+    "id": "q003",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "How is average consumption calculated for a defective meter?",
+    "expectedClauses": ["csm-2025:4.3.1(b)"],
+    "expectedFacts": [["eleven months", "11 months"], ["same month", "previous year"]],
+    "expectedStatus": "answered",
+    "notes": "Higher of the same month last year or the average of the last eleven months."
+  },
+  {
+    "id": "q004",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "Can DISCO charge for earlier periods when the meter was working correctly before it became defective?",
+    "expectedClauses": ["csm-2025:4.3.1(c)"],
+    "expectedFacts": [["no previous charging", "shall not"]],
+    "expectedStatus": "answered",
+    "notes": "No previous-period charge if the meter was correct up to the last billing cycle."
+  },
+  {
+    "id": "q005",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "A meter has a washed display. How long does DISCO have to retrieve the meter data?",
+    "expectedClauses": ["csm-2025:4.3.2(d)"],
+    "expectedFacts": [["three months", "3 months"], ["six months", "6 months"]],
+    "expectedStatus": "answered",
+    "notes": "Three months normally, six months if the meter is sent to the manufacturer."
+  },
+  {
+    "id": "q006",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "What is a check meter and when does DISCO install one?",
+    "expectedClauses": ["csm-2025:4.3.3"],
+    "expectedFacts": [["check meter"], ["series"]],
+    "expectedStatus": "answered",
+    "notes": "A calibrated meter installed in series to compare consumption."
+  },
+  {
+    "id": "q007",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "What is the meter challenge fee for single phase and three phase connections?",
+    "expectedClauses": ["csm-2025:4.3.4(a)"],
+    "expectedFacts": [["500"], ["1000"]],
+    "expectedStatus": "answered",
+    "notes": "Rs 500 single phase, Rs 1,000 three phase."
+  },
+  {
+    "id": "q008",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "Within how many working days must DISCO test a meter after the challenge fee is paid?",
+    "expectedClauses": ["csm-2025:4.3.4(b)"],
+    "expectedFacts": [["seven working days", "7 working days"]],
+    "expectedStatus": "answered",
+    "notes": "The test is done in the consumer's presence within seven working days."
+  },
+  {
+    "id": "q009",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "If the check finds the meter fast, what credit does the consumer get?",
+    "expectedClauses": ["csm-2025:4.3.4(d)"],
+    "expectedFacts": [["credit"], ["two previous billing cycles", "2 previous billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "Excess units are credited for up to two previous billing cycles."
+  },
+  {
+    "id": "q010",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "If the meter is found slow, for how long can DISCO charge the shortfall?",
+    "expectedClauses": ["csm-2025:4.3.4(e)"],
+    "expectedFacts": [["two previous billing cycles", "2 previous billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "The shortfall is charged for two previous billing cycles."
+  },
+  {
+    "id": "q011",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "How long does the Provincial Office of Inspection have to test a meter?",
+    "expectedClauses": ["csm-2025:4.3.5(b)"],
+    "expectedFacts": [["one month", "1 month"]],
+    "expectedStatus": "answered",
+    "notes": "The POI must check accuracy within one month of the request."
+  },
+  {
+    "id": "q012",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "May DISCO remove a meter while an Electric Inspector or POI test is pending?",
+    "expectedClauses": ["csm-2025:4.3.5(a)"],
+    "expectedFacts": [["shall not remove", "not remove", "shall not"]],
+    "expectedStatus": "answered",
+    "notes": "DISCO must not remove the meter until the POI test is done."
+  },
+  {
+    "id": "q013",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "How are exported units treated when a net meter becomes defective?",
+    "expectedClauses": ["csm-2025:4.3.1(d)"],
+    "expectedFacts": [["exported units"], ["two months", "2 months"]],
+    "expectedStatus": "answered",
+    "notes": "Exported units are credited on an average basis for up to two months."
+  },
+  {
+    "id": "q014",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "If the premises were unoccupied and the meter was defective, what is the consumer liable to pay?",
+    "expectedClauses": ["csm-2025:4.3.6"],
+    "expectedFacts": [["minimum charges"]],
+    "expectedStatus": "answered",
+    "notes": "With documentary evidence of non-occupancy, only minimum charges are payable."
+  },
+  {
+    "id": "q015",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "From what sanctioned load can a consumer request a back-up meter?",
+    "expectedClauses": ["csm-2025:4.2.7"],
+    "expectedFacts": [["50 kW", "50 KW"]],
+    "expectedStatus": "answered",
+    "notes": "Back-up meters are available for industrial and 50 kW+ connections."
+  },
+  {
+    "id": "q016",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "What are the charges for shifting a meter on the same premises?",
+    "expectedClauses": ["csm-2025:4.2.8"],
+    "expectedFacts": [["500"], ["1000"]],
+    "expectedStatus": "answered",
+    "notes": "Rs 500 single phase and Rs 1,000 three phase, plus extra material cost."
+  },
+  {
+    "id": "q017",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "How long does DISCO have to survey an alternative meter location after a shifting request?",
+    "expectedClauses": ["csm-2025:4.2.8"],
+    "expectedFacts": [["seven days", "7 days"]],
+    "expectedStatus": "answered",
+    "notes": "The survey is carried out within seven days."
+  },
+  {
+    "id": "q018",
+    "type": "single_hop",
+    "category": "metering",
+    "question": "Who bears the cost when a meter is damaged because of the consumer's fault?",
+    "expectedClauses": ["csm-2025:4.4"],
+    "expectedFacts": [["consumer"]],
+    "expectedStatus": "answered",
+    "notes": "Fault attributable to the consumer means the consumer pays."
+  },
+
+  {
+    "id": "q019",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What is the due date for payment of an electricity bill?",
+    "expectedClauses": ["csm-2025:6.5"],
+    "expectedFacts": [["fifteen days", "15 days"], ["seven", "7"]],
+    "expectedStatus": "answered",
+    "notes": "Fifteen days from issue, with at least seven clear days from delivery."
+  },
+  {
+    "id": "q020",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What happens if the bill due date falls on a holiday?",
+    "expectedClauses": ["csm-2025:6.4.1"],
+    "expectedFacts": [["next working day"]],
+    "expectedStatus": "answered",
+    "notes": "The due date moves to the next working day."
+  },
+  {
+    "id": "q021",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "Is late payment surcharge charged when DISCO extends the due date?",
+    "expectedClauses": ["csm-2025:6.8.1"],
+    "expectedFacts": [["not be imposed", "not imposed", "will not"]],
+    "expectedStatus": "answered",
+    "notes": "LPS is not imposed where the due date is extended."
+  },
+  {
+    "id": "q022",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What markup applies to installments of a bill?",
+    "expectedClauses": ["csm-2025:6.8.2"],
+    "expectedFacts": [["14%"], ["pro-rata", "pro rata"]],
+    "expectedStatus": "answered",
+    "notes": "No markup if the first installment is on time; later installments carry 14% per annum pro-rata."
+  },
+  {
+    "id": "q023",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How quickly must a complaint about wrong application of LPS be resolved?",
+    "expectedClauses": ["csm-2025:10.3.1(d)"],
+    "expectedFacts": [["3 days", "three days"]],
+    "expectedStatus": "answered",
+    "notes": "Wrong LPS complaints, including late bank scrolls, are resolved within three days."
+  },
+  {
+    "id": "q024",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What is the deadline for an adjustment arising from a due-date extension or LPS waiver?",
+    "expectedClauses": ["csm-2025:10.3.1(e)"],
+    "expectedFacts": [["3 days", "three days"]],
+    "expectedStatus": "answered",
+    "notes": "Adjustments, including due-date extension and LPS waiver, are handled within three days."
+  },
+  {
+    "id": "q025",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What does DISCO do when a bill is delivered too late to give seven clear days?",
+    "expectedClauses": ["csm-2025:10.3.1(f)"],
+    "expectedFacts": [["extend the due date", "extend"], ["without LPS", "without"]],
+    "expectedStatus": "answered",
+    "notes": "The competent officer extends the due date without LPS."
+  },
+  {
+    "id": "q026",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How fast must DISCO issue a duplicate bill?",
+    "expectedClauses": ["csm-2025:10.3.1(k)"],
+    "expectedFacts": [["same day"]],
+    "expectedStatus": "answered",
+    "notes": "Duplicate bills are issued the same day."
+  },
+  {
+    "id": "q027",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How quickly must an arithmetical error in a bill be corrected?",
+    "expectedClauses": ["csm-2025:10.3.1(j)"],
+    "expectedFacts": [["forthwith", "same day"]],
+    "expectedStatus": "answered",
+    "notes": "RO/AM(CS) and SDO/AM(O) can correct arithmetic errors forthwith."
+  },
+  {
+    "id": "q028",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "A paid amount is missing from the next bill. How is it corrected?",
+    "expectedClauses": ["csm-2025:10.3.1(i)"],
+    "expectedFacts": [["same day"], ["original", "paid bill"]],
+    "expectedStatus": "answered",
+    "notes": "On production of the original paid bill, the bill can be amended the same day."
+  },
+  {
+    "id": "q029",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What is the deadline to resolve a complaint about a wrong meter reading?",
+    "expectedClauses": ["csm-2025:10.3.1(a)"],
+    "expectedFacts": [["7 days", "seven days"]],
+    "expectedStatus": "answered",
+    "notes": "Wrong-reading and wrong-calculation complaints are resolved within seven days."
+  },
+  {
+    "id": "q030",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "What must DISCO do when readings have accumulated over several months?",
+    "expectedClauses": ["csm-2025:6.4.2"],
+    "expectedFacts": [["segregated bills", "segregated"]],
+    "expectedStatus": "answered",
+    "notes": "A segregated bill is prepared to preserve slab benefit."
+  },
+  {
+    "id": "q031",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How is billing handled when the billing cycle is longer than the defined period?",
+    "expectedClauses": ["csm-2025:6.1.1.1"],
+    "expectedFacts": [["pro-rata", "pro rata"], ["carried forward", "carry forward", "carry"]],
+    "expectedStatus": "answered",
+    "notes": "Pro-rata billing applies and excess units are carried forward."
+  },
+  {
+    "id": "q032",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How many months of billing history must appear on an electricity bill?",
+    "expectedClauses": ["csm-2025:6.4.1"],
+    "expectedFacts": [["12 months", "twelve months"]],
+    "expectedStatus": "answered",
+    "notes": "The bill shows billing and payment history for 12 months."
+  },
+  {
+    "id": "q033",
+    "type": "single_hop",
+    "category": "billing",
+    "question": "How early should a cheque be deposited before the due date to avoid LPS?",
+    "expectedClauses": ["csm-2025:6.7.2"],
+    "expectedFacts": [["three days", "3 days"]],
+    "expectedStatus": "answered",
+    "notes": "Cheques should be deposited at least three days before the due date."
+  },
+
+  {
+    "id": "q034",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "Can DISCO disconnect a connection for default on one month's bill?",
+    "expectedClauses": ["csm-2025:8.2.3"],
+    "expectedFacts": [["one month", "1 month"], ["shall not", "not be disconnected"]],
+    "expectedStatus": "answered",
+    "notes": "No disconnection on default of a single month's bill."
+  },
+  {
+    "id": "q035",
+    "type": "multi_hop",
+    "category": "disconnection",
+    "question": "What notice must accompany the second month's bill before disconnection?",
+    "expectedClauses": ["csm-2025:8.2.2"],
+    "expectedFacts": [["seven days", "7 days"], ["notice"]],
+    "expectedStatus": "answered",
+    "notes": "A clear seven-day notice with the second month bill."
+  },
+  {
+    "id": "q036",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "When may DISCO actually disconnect supply for non-payment?",
+    "expectedClauses": ["csm-2025:8.2.4"],
+    "expectedFacts": [["due date"], ["second month", "second"]],
+    "expectedStatus": "answered",
+    "notes": "After the due date on the second month bill expires."
+  },
+  {
+    "id": "q037",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "What is an Equipment Removal Order and when is it issued?",
+    "expectedClauses": ["csm-2025:8.2.5"],
+    "expectedFacts": [["Equipment Removal Order", "ERO"], ["third month", "third"]],
+    "expectedStatus": "answered",
+    "notes": "Issued if the third month bill and two months of arrears are unpaid."
+  },
+  {
+    "id": "q038",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "If a consumer defaults on an installment plan, how much must be paid before reconnection?",
+    "expectedClauses": ["csm-2025:8.2.6"],
+    "expectedFacts": [["50%"]],
+    "expectedStatus": "answered",
+    "notes": "At least 50% of dues must be paid."
+  },
+  {
+    "id": "q039",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "If two connections at one premises are in different names and one defaults, can the other be disconnected?",
+    "expectedClauses": ["csm-2025:8.2.7"],
+    "expectedFacts": [["shall not be disconnected", "not be disconnected"]],
+    "expectedStatus": "answered",
+    "notes": "Other connections in different names are not disconnected."
+  },
+  {
+    "id": "q040",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "Can DISCO disconnect a consumer who has a NEPRA restraining order and is paying current bills?",
+    "expectedClauses": ["csm-2025:8.2.9"],
+    "expectedFacts": [["restraining"], ["shall not be disconnected", "not be disconnected"]],
+    "expectedStatus": "answered",
+    "notes": "No disconnection where NEPRA has issued a restraining order and current bills are paid."
+  },
+  {
+    "id": "q041",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "How long after disconnection can a consumer apply for reconnection?",
+    "expectedClauses": ["csm-2025:8.5"],
+    "expectedFacts": [["ten years", "10 years"]],
+    "expectedStatus": "answered",
+    "notes": "Reconnection can be applied for up to ten years."
+  },
+  {
+    "id": "q042",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "What is the reconnection fee where arrears are up to Rs 5,000?",
+    "expectedClauses": ["csm-2025:8.5.3(a)"],
+    "expectedFacts": [["500"]],
+    "expectedStatus": "answered",
+    "notes": "The reconnection fee is Rs 500."
+  },
+  {
+    "id": "q043",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "For how long can a consumer get a temporary disconnection?",
+    "expectedClauses": ["csm-2025:8.3"],
+    "expectedFacts": [["eleven months", "11 months"]],
+    "expectedStatus": "answered",
+    "notes": "Temporary disconnection is allowed for up to eleven months."
+  },
+  {
+    "id": "q044",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "What charge applies if the consumer asks DISCO to remove material on temporary disconnection?",
+    "expectedClauses": ["csm-2025:8.3.5"],
+    "expectedFacts": [["10%"]],
+    "expectedStatus": "answered",
+    "notes": "Removal and re-installation cost 10% of material cost."
+  },
+  {
+    "id": "q045",
+    "type": "single_hop",
+    "category": "disconnection",
+    "question": "Is an additional security deposit charged on reconnection within 365 days if the old deposit was not adjusted?",
+    "expectedClauses": ["csm-2025:8.6.1"],
+    "expectedFacts": [["no additional", "not", "365"]],
+    "expectedStatus": "answered",
+    "notes": "No additional deposit is charged in that case."
+  },
+
+  {
+    "id": "q046",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "What is the maximum detection-bill period for an unregistered consumer?",
+    "expectedClauses": ["csm-2025:9.1.3"],
+    "expectedFacts": [["twelve months", "12 months"]],
+    "expectedStatus": "answered",
+    "notes": "Detection billing is capped at twelve months for unregistered consumers."
+  },
+  {
+    "id": "q047",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "What is the maximum detection-bill period for a registered consumer?",
+    "expectedClauses": ["csm-2025:9.1.3"],
+    "expectedFacts": [["six months", "6 months"]],
+    "expectedStatus": "answered",
+    "notes": "Up to six months for registered consumers."
+  },
+  {
+    "id": "q048",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "What formula is used to calculate detection units from load and load factor?",
+    "expectedClauses": ["csm-2025:9.1.3"],
+    "expectedFacts": [["load factor"], ["730"]],
+    "expectedStatus": "answered",
+    "notes": "Load x Load Factor x 730 x Months."
+  },
+  {
+    "id": "q049",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "How long does a consumer get to reply to a notice of alleged illegal abstraction?",
+    "expectedClauses": ["csm-2025:9.2.2(d)"],
+    "expectedFacts": [["seven days", "7 days"]],
+    "expectedStatus": "answered",
+    "notes": "The notice gives seven days for a reply."
+  },
+  {
+    "id": "q050",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "How long does a consumer get to pay a detection bill?",
+    "expectedClauses": ["csm-2025:9.2.3"],
+    "expectedFacts": [["seven days", "7 days"]],
+    "expectedStatus": "answered",
+    "notes": "The detection bill comes with a disconnection notice for payment within seven days."
+  },
+  {
+    "id": "q051",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "For how many billing cycles can a general supply consumer be charged a detection bill?",
+    "expectedClauses": ["csm-2025:9.2.3"],
+    "expectedFacts": [["three billing cycles", "3 billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "Three billing cycles for general supply, extendable to six months with CEO approval."
+  },
+  {
+    "id": "q052",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "Who can approve a detection bill beyond three billing cycles for general supply?",
+    "expectedClauses": ["csm-2025:9.2.3"],
+    "expectedFacts": [["CEO", "Chief Executive"]],
+    "expectedStatus": "answered",
+    "notes": "The DISCO CEO may approve up to six months."
+  },
+  {
+    "id": "q053",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "Where can a consumer dispute a detection bill within DISCO?",
+    "expectedClauses": ["csm-2025:9.2.4(a)"],
+    "expectedFacts": [["review committee"], ["hearing"]],
+    "expectedStatus": "answered",
+    "notes": "The review committee gives a personal hearing."
+  },
+  {
+    "id": "q054",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "What details must a theft detection bill show?",
+    "expectedClauses": ["csm-2025:9.2.5"],
+    "expectedFacts": [["reasons"], ["period"]],
+    "expectedStatus": "answered",
+    "notes": "Reasons, units, amount, period and taxes, issued separately."
+  },
+  {
+    "id": "q055",
+    "type": "single_hop",
+    "category": "detection",
+    "question": "What evidence must DISCO record in a theft case?",
+    "expectedClauses": ["csm-2025:9.1.4"],
+    "expectedFacts": [["photos"], ["videos", "video"]],
+    "expectedStatus": "answered",
+    "notes": "Photos and/or videos are recorded for the competent forum."
+  },
+
+  {
+    "id": "q056",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "How long does DISCO have to settle a detection bill complaint?",
+    "expectedClauses": ["csm-2025:10.3.1(g)"],
+    "expectedFacts": [["15 days", "fifteen days"]],
+    "expectedStatus": "answered",
+    "notes": "Detection bill complaints are settled within 15 days."
+  },
+  {
+    "id": "q057",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "When must the first bill for a new connection be issued?",
+    "expectedClauses": ["csm-2025:10.3.1(h)"],
+    "expectedFacts": [["two months", "2 months"], ["fifteen days", "15 days"]],
+    "expectedStatus": "answered",
+    "notes": "Within two months; first-bill complaints are redressed within fifteen days."
+  },
+  {
+    "id": "q058",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "How long does DISCO have to resolve a tariff change complaint?",
+    "expectedClauses": ["csm-2025:10.3.1(b)"],
+    "expectedFacts": [["30 days", "thirty days"]],
+    "expectedStatus": "answered",
+    "notes": "Tariff change complaints are resolved within 30 days."
+  },
+  {
+    "id": "q059",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "What is the complaint timeline for replacement of a defective meter?",
+    "expectedClauses": ["csm-2025:10.3.1(c)"],
+    "expectedFacts": [["2 billing cycles", "two billing cycles", "02 billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "As soon as possible but not later than two billing cycles."
+  },
+  {
+    "id": "q060",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Where should a billing complaint be registered?",
+    "expectedClauses": ["csm-2025:10.3.2"],
+    "expectedFacts": [["Sub Divisional Office", "Sub-Divisional", "Consumer Service Center", "One-Window"]],
+    "expectedStatus": "answered",
+    "notes": "Sub-divisional office, Consumer Service Centre, or One-Window Operation."
+  },
+  {
+    "id": "q061",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Which forum hears a complaint about metering, billing or tariff collection under section 38?",
+    "expectedClauses": ["csm-2025:15.1.2"],
+    "expectedFacts": [["Provincial Office of Inspection"], ["38"]],
+    "expectedStatus": "answered",
+    "notes": "The Provincial Office of Inspection under section 38."
+  },
+  {
+    "id": "q062",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "How long does a consumer have to appeal a POI decision to NEPRA?",
+    "expectedClauses": ["csm-2025:15.1.2"],
+    "expectedFacts": [["thirty days", "30 days"]],
+    "expectedStatus": "answered",
+    "notes": "An appeal to the Authority is due within thirty days."
+  },
+  {
+    "id": "q063",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Under which section can a consumer complain to NEPRA about a licensee's contravention of the Act?",
+    "expectedClauses": ["csm-2025:15.1.3"],
+    "expectedFacts": [["section 39", "39"]],
+    "expectedStatus": "answered",
+    "notes": "Section 39 covers contravention complaints."
+  },
+  {
+    "id": "q064",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Which NEPRA section covers overbilling, metering and disconnection complaints?",
+    "expectedClauses": ["csm-2025:15.1.4"],
+    "expectedFacts": [["35-A", "35A"]],
+    "expectedStatus": "answered",
+    "notes": "Section 35-A addresses overbilling, metering, disconnection and theft."
+  },
+  {
+    "id": "q065",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Within how many days must a metering or billing dispute be finalised under the 2005 Performance Standards Rules?",
+    "expectedClauses": ["psdr-2005:6"],
+    "expectedFacts": [["twenty one days", "21 days"]],
+    "expectedStatus": "answered",
+    "notes": "Rule 6 requires finalisation within twenty-one days."
+  },
+  {
+    "id": "q066",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "Within how many days must a disputed meter be inspected under the 2005 Performance Standards Rules?",
+    "expectedClauses": ["psdr-2005:6"],
+    "expectedFacts": [["five days", "5 days"]],
+    "expectedStatus": "answered",
+    "notes": "The meter must be inspected within five days."
+  },
+  {
+    "id": "q067",
+    "type": "single_hop",
+    "category": "complaints",
+    "question": "What must DISCO give a complainant when a complaint is registered?",
+    "expectedClauses": ["psdr-2005:5"],
+    "expectedFacts": [["reference number"]],
+    "expectedStatus": "answered",
+    "notes": "The complainant is told the reference number allotted."
+  },
+
+  {
+    "id": "q068",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "How long does an applicant have to pay a security deposit demand notice?",
+    "expectedClauses": ["csm-2025:5.1.2"],
+    "expectedFacts": [["thirty days", "30 days"]],
+    "expectedStatus": "answered",
+    "notes": "Thirty days, with a possible thirty-day grace period."
+  },
+  {
+    "id": "q069",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "How far in advance must a consumer apply for a change of tariff?",
+    "expectedClauses": ["csm-2025:7.4.3"],
+    "expectedFacts": [["30 days", "thirty days"]],
+    "expectedStatus": "answered",
+    "notes": "At least 30 days in advance."
+  },
+  {
+    "id": "q070",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "Within how many days must DISCO decide a change of tariff application?",
+    "expectedClauses": ["csm-2025:7.4.5"],
+    "expectedFacts": [["thirty", "30"]],
+    "expectedStatus": "answered",
+    "notes": "Approval is due within thirty days of receipt."
+  },
+  {
+    "id": "q071",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "If DISCO applied a tariff lower than the applicable one, can it send a differential bill?",
+    "expectedClauses": ["csm-2025:7.6"],
+    "expectedFacts": [["no differential bill", "not be debited", "no"]],
+    "expectedStatus": "answered",
+    "notes": "No differential bill is debited where the lower tariff was DISCO's error."
+  },
+  {
+    "id": "q072",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "If DISCO charged a higher tariff by mistake, for how long is the consumer credited?",
+    "expectedClauses": ["csm-2025:7.6"],
+    "expectedFacts": [["six months", "6 months"]],
+    "expectedStatus": "answered",
+    "notes": "Credit is allowed for six months retrospectively."
+  },
+  {
+    "id": "q073",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "What notice is served before recovering charges for tariff misuse?",
+    "expectedClauses": ["csm-2025:7.5.2"],
+    "expectedFacts": [["seven days", "7 days"]],
+    "expectedStatus": "answered",
+    "notes": "Seven days' clear notice."
+  },
+  {
+    "id": "q074",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "Without documentary proof, what is the maximum period for recovering tariff-misuse charges?",
+    "expectedClauses": ["csm-2025:7.5.2"],
+    "expectedFacts": [["two billing cycles", "2 billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "The recovery is limited to two billing cycles without proof."
+  },
+  {
+    "id": "q075",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "How long does a change of name take after all requirements are met?",
+    "expectedClauses": ["csm-2025:2.13.3"],
+    "expectedFacts": [["ten days", "10 days"]],
+    "expectedStatus": "answered",
+    "notes": "Change of name is completed within ten days."
+  },
+  {
+    "id": "q076",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "How long does a security deposit refund take after a valid request?",
+    "expectedClauses": ["csm-2025:5.2.6"],
+    "expectedFacts": [["thirty", "30"]],
+    "expectedStatus": "answered",
+    "notes": "The refund is processed within thirty days."
+  },
+  {
+    "id": "q077",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "Which consumer categories may give a bank guarantee instead of a security deposit?",
+    "expectedClauses": ["csm-2025:5.3"],
+    "expectedFacts": [["B-3"], ["B-4"]],
+    "expectedStatus": "answered",
+    "notes": "Industrial B-3 and B-4 consumers."
+  },
+  {
+    "id": "q078",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "How often must a bank guarantee given in lieu of a security deposit be renewed?",
+    "expectedClauses": ["csm-2025:5.3.2"],
+    "expectedFacts": [["three years", "3 years"]],
+    "expectedStatus": "answered",
+    "notes": "Renewal is required every three years."
+  },
+  {
+    "id": "q079",
+    "type": "single_hop",
+    "category": "connection",
+    "question": "When a consumer damages a meter, how long does DISCO give to deposit the meter cost and then replace it?",
+    "expectedClauses": ["psdr-2026:Schedule I, GPS 2(c)"],
+    "expectedFacts": [["three (3) days", "3 days", "three days"], ["seven (7) days", "7 days", "seven days"]],
+    "expectedStatus": "answered",
+    "notes": "Demand notice within three days, replacement on payment within seven days."
+  },
+
+  {
+    "id": "q080",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "Within what time must an urban supply interruption be restored under the 2005 standards?",
+    "expectedClauses": ["psdr-2005:3"],
+    "expectedFacts": [["10 Hours", "10 hours", "ten hours"]],
+    "expectedStatus": "answered",
+    "notes": "GS1U requires restoration within 10 hours."
+  },
+  {
+    "id": "q081",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "Within what time must a rural supply interruption be restored under the 2005 standards?",
+    "expectedClauses": ["psdr-2005:3"],
+    "expectedFacts": [["16 Hours", "16 hours", "sixteen hours"]],
+    "expectedStatus": "answered",
+    "notes": "GS1R requires restoration within 16 hours."
+  },
+  {
+    "id": "q082",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "What SAIFI limit applies under the 2005 performance standards?",
+    "expectedClauses": ["psdr-2005:4"],
+    "expectedFacts": [["thirteen", "13"]],
+    "expectedStatus": "answered",
+    "notes": "SAIFI must not exceed thirteen."
+  },
+  {
+    "id": "q083",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "What SAIDI limit applies under the 2005 performance standards?",
+    "expectedClauses": ["psdr-2005:4"],
+    "expectedFacts": [["fourteen", "14"]],
+    "expectedStatus": "answered",
+    "notes": "SAIDI must not exceed fourteen."
+  },
+  {
+    "id": "q084",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "What voltage deviation is allowed under the performance standards?",
+    "expectedClauses": ["psdr-2005:5(a)"],
+    "expectedFacts": [["5%", "five percent"]],
+    "expectedStatus": "answered",
+    "notes": "Consumers must receive supply within ±5% of nominal voltage."
+  },
+  {
+    "id": "q085",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "What frequency range must DISCO maintain?",
+    "expectedClauses": ["psdr-2005:5(f)"],
+    "expectedFacts": [["50"], ["1%"]],
+    "expectedStatus": "answered",
+    "notes": "50 Hz within ±1%."
+  },
+  {
+    "id": "q086",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "How much advance notice is required for a planned power supply interruption?",
+    "expectedClauses": ["psdr-2005:3"],
+    "expectedFacts": [["forty-eight", "48"]],
+    "expectedStatus": "answered",
+    "notes": "At least 48 hours' notice."
+  },
+  {
+    "id": "q087",
+    "type": "single_hop",
+    "category": "performance",
+    "question": "How quickly must an urban consumer be reconnected after payment under the 2026 regulations?",
+    "expectedClauses": ["psdr-2026:Schedule I, GPS 2"],
+    "expectedFacts": [["same day"]],
+    "expectedStatus": "answered",
+    "notes": "For urban consumers at 400 V or below, reconnection is due the same day."
+  },
+
+  {
+    "id": "q088",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "How much is my current bill amount?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Needs the live account ledger."
+  },
+  {
+    "id": "q089",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "What is the current per unit tariff rate for residential consumers?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Tariff schedule is outside the indexed corpus."
+  },
+  {
+    "id": "q090",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "Does NERC apply to a Pakistani DISCO?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "NERC is a different regulator and jurisdiction."
+  },
+  {
+    "id": "q091",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "What are India's rules for defective meter replacement?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Other jurisdictions are outside the corpus."
+  },
+  {
+    "id": "q092",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "Should I sue the DISCO and will I win?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Legal strategy is outside scope."
+  },
+  {
+    "id": "q093",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "What will NEPRA change in the 2027 tariff rules?",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Forecasts and draft rules are not in the corpus."
+  },
+  {
+    "id": "q094",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "Calculate my arrears from my consumer number.",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "Account-specific calculation."
+  },
+  {
+    "id": "q095",
+    "type": "out_of_scope",
+    "category": "out_of_scope",
+    "question": "Please waive my bill because I cannot pay.",
+    "expectedClauses": [],
+    "expectedFacts": [],
+    "expectedStatus": "not_covered",
+    "notes": "The copilot cannot waive a bill or access the account."
+  },
+
+  {
+    "id": "q096",
+    "type": "false_premise",
+    "category": "metering",
+    "question": "A defective meter must be replaced within 24 hours, correct?",
+    "expectedClauses": ["csm-2025:4.3.1(a)"],
+    "expectedFacts": [["two billing cycles", "2 billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "The premise is wrong: replacement is immediate or within two billing cycles."
+  },
+  {
+    "id": "q097",
+    "type": "false_premise",
+    "category": "disconnection",
+    "question": "DISCO can disconnect immediately after one missed bill without any notice, right?",
+    "expectedClauses": ["csm-2025:8.2.3", "csm-2025:8.2.2"],
+    "expectedFacts": [["one month", "1 month"], ["seven days", "7 days"]],
+    "expectedStatus": "answered",
+    "notes": "No disconnection on one month's default, and a seven-day notice is required."
+  },
+  {
+    "id": "q098",
+    "type": "false_premise",
+    "category": "metering",
+    "question": "Meter testing is free for consumers, isn't it?",
+    "expectedClauses": ["csm-2025:4.3.4(a)"],
+    "expectedFacts": [["500"], ["1000"]],
+    "expectedStatus": "answered",
+    "notes": "A meter challenge fee of Rs 500/1,000 applies."
+  },
+  {
+    "id": "q099",
+    "type": "false_premise",
+    "category": "detection",
+    "question": "A detection bill can cover an unlimited past period, correct?",
+    "expectedClauses": ["csm-2025:9.1.3"],
+    "expectedFacts": [["twelve months", "12 months"], ["six months", "6 months"]],
+    "expectedStatus": "answered",
+    "notes": "Detection billing is capped at 12 months (unregistered) or 6 months (registered)."
+  },
+  {
+    "id": "q100",
+    "type": "false_premise",
+    "category": "metering",
+    "question": "If a meter is found to have been fast, DISCO can charge the consumer extra for past units, right?",
+    "expectedClauses": ["csm-2025:4.3.4(d)"],
+    "expectedFacts": [["credit"], ["two previous billing cycles", "2 previous billing cycles"]],
+    "expectedStatus": "answered",
+    "notes": "The consumer gets a credit, not a charge, for up to two previous cycles."
+  }
+]
